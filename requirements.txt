@@ -1,0 +1,7 @@
+yfinance
+streamlit
+matplotlib
+statsmodels
+scikit-learn
+pandas
+numpy
