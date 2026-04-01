@@ -9,7 +9,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_curve, auc, precision_recall_curve
 
 # Page Config
-st.set_page_config(page_title="Risk Analyzer Pro", layout="wide")
+st.set_page_config(page_title="OmniSight - Early Warning System", layout="wide")
 st.title("🛡️ Systematic & Unsystematic Risk Early Warning System")
 
 # -------- 0. ENHANCED SEARCH & RECOMMENDATIONS --------
